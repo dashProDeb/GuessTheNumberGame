@@ -1,0 +1,3 @@
+When I used to go my math Jesus Ovi Sir around the time of high-school intermediate Higher math class . 
+In between gaps of marathon class he used to show us math tricks to get dopamine hit to continue the urge to study in peace of mind , 
+One fine day he pulled of This guessing game and amazed us so good to be rememberd and cherish those days...
